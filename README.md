@@ -238,3 +238,7 @@ Please follow the contribution guidelines in `.github/CONTRIBUTING.md`. Keep cha
 ## [License](LICENSE.md)
 
 This project uses the Apache-2.0 license for included TFJS assets (see individual files) and the repository's LICENSE file if present.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/toxicguard-ai](https://vkrishna04.me/projects/toxicguard-ai).
