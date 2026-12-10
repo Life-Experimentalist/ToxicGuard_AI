@@ -1,0 +1,10 @@
+# Toxic Shield
+
+> Toxic Shield is a browser extension that detects toxic language as it is typed, and can censor it, using an on-device model.
+
+It is a cross-browser extension built on TensorFlow.js and the toxicity model. Classification runs locally in the extension's background service worker, so the text being checked never leaves the browser. The model weights are downloaded from TF Hub the first time the model loads.
+
+## Links
+
+- [Live site](https://toxic.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/ToxicGuard_AI)
