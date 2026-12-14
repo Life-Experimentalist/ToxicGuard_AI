@@ -242,3 +242,7 @@ This project uses the Apache-2.0 license for included TFJS assets (see individua
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/toxicguard-ai](https://vkrishna04.me/projects/toxicguard-ai).
+
+Live site: https://toxic.vkrishna04.me/
+
+More projects: https://vkrishna04.me/projects
